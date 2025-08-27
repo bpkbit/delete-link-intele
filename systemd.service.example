@@ -1,0 +1,14 @@
+[Unit]
+Description=Telegram delete-links bot
+After=network.target
+
+
+[Service]
+WorkingDirectory=/srv/telegram-delete-links-bot
+ExecStart=/usr/bin/python3 /srv/telegram-delete-links-bot/bot.py
+Restart=always
+User=botuser
+
+
+[Install]
+WantedBy=multi-user.target
